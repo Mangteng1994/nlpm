@@ -516,25 +516,7 @@
       "pipeline_prs": [
         2122
       ],
-      "prs": [
-        {
-          "number": 2122,
-          "state": "CLOSED",
-          "mergedAt": null,
-          "closedAt": "2026-05-26T09:28:43Z",
-          "title": "fix: pin chrome-devtools-mcp npx version in plugin.json",
-          "updatedAt": "2026-06-12T11:49:47Z",
-          "createdAt": "2026-05-26T07:18:10Z",
-          "outcome": "rejected",
-          "fingerprints": [
-            "sha256:32ba60c0173cc7ca687047dbd351915f743b63f8a370da582839fc6e85e8d823"
-          ],
-          "rule_ids": [
-            "SEC-unpinned-semver"
-          ],
-          "stale_90d_emitted": false
-        }
-      ],
+      "prs": [],
       "rule_adopted": false,
       "score": 94,
       "security": "CLEAR",
@@ -5284,13 +5266,13 @@
         },
         {
           "number": 190,
-          "state": "OPEN",
+          "state": "CLOSED",
           "mergedAt": null,
-          "closedAt": null,
+          "closedAt": "2026-12-07T12:27:45Z",
           "title": "fix(huggingface-community-evals): correct stale skill references",
-          "updatedAt": "2026-08-07T13:44:55Z",
+          "updatedAt": "2026-12-07T12:27:45Z",
           "createdAt": "2026-07-05T02:49:28Z",
-          "outcome": "open",
+          "outcome": "rejected",
           "fingerprints": [
             "sha256:257f62ee3c180d4a0661e7579b30bcc1a412e7829a0fb87c395fd513361965f3",
             "sha256:ebbe16097a8bd6a7fd4864e9161a077becc4769bbc53a4eb26908afac74ffd43"
