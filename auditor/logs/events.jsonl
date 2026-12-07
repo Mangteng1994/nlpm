@@ -4644,3 +4644,5 @@
 {"timestamp":"2026-12-07T01:59:22Z","workflow":"track","event":"status_check","run_id":"47731094420","run_number":438,"data":{"contributed":47,"tracked":43,"case_study_ready":44,"rule_adopted":1}}
 {"timestamp":"2026-12-07T03:09:19Z","workflow":"daily-report","event":"report_generated","run_id":"47740364221","run_number":120,"data":{"total_repos":288}}
 {"timestamp":"2026-12-07T03:42:48Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"47744248529","run_number":120,"data":{"repos":288,"findings":5328,"advisories":22}}
+{"timestamp":"2026-12-07T14:49:55Z","workflow":"track","event":"finding_outcome","run_id":"47845325756","run_number":439,"data":{"pr":"huggingface/skills#190","pr_state":"closed_unmerged","fingerprints":["sha256:257f62ee3c180d4a0661e7579b30bcc1a412e7829a0fb87c395fd513361965f3","sha256:ebbe16097a8bd6a7fd4864e9161a077becc4769bbc53a4eb26908afac74ffd43"],"rule_ids":["BUG-broken-reference","BUG-broken-reference"]}}
+{"timestamp":"2026-12-07T14:55:36Z","workflow":"track","event":"status_check","run_id":"47845325756","run_number":439,"data":{"contributed":47,"tracked":43,"case_study_ready":44,"rule_adopted":1}}
