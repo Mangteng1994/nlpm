@@ -4643,3 +4643,4 @@
 {"timestamp":"2026-12-06T17:45:17Z","workflow":"refine-rules","event":"proposals_prepared","run_id":"47680975669","run_number":18,"data":{"proposals":7,"skipped_existing_open":0}}
 {"timestamp":"2026-12-07T01:59:22Z","workflow":"track","event":"status_check","run_id":"47731094420","run_number":438,"data":{"contributed":47,"tracked":43,"case_study_ready":44,"rule_adopted":1}}
 {"timestamp":"2026-12-07T03:09:19Z","workflow":"daily-report","event":"report_generated","run_id":"47740364221","run_number":120,"data":{"total_repos":288}}
+{"timestamp":"2026-12-07T03:42:48Z","workflow":"dashboard","event":"dashboard_rendered","run_id":"47744248529","run_number":120,"data":{"repos":288,"findings":5328,"advisories":22}}
