@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:56:41Z",
+  "generated_at": "2026-12-10T10:37:36Z",
   "since": null,
   "summary": {
     "total_repos": 288,
@@ -2713,7 +2713,7 @@
     },
     {
       "repo": "ccplugins/awesome-claude-code-plugins",
-      "status": "contributed",
+      "status": "tracked",
       "stars": null,
       "score": 78,
       "security": "CLEAR",
@@ -6494,6 +6494,17 @@
     {
       "day": "2026-12-09",
       "counts": {
+        "report_generated": 1,
+        "dashboard_rendered": 1,
+        "finding_outcome": 1,
+        "status_check": 1
+      }
+    },
+    {
+      "day": "2026-12-10",
+      "counts": {
+        "finding_outcome": 5,
+        "status_check": 1,
         "report_generated": 1
       }
     }
