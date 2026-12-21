@@ -1269,6 +1269,23 @@
             "SEC-outbound-api-call"
           ],
           "stale_90d_emitted": false
+        },
+        {
+          "number": 149,
+          "state": "MERGED",
+          "mergedAt": "2026-04-30T21:46:21Z",
+          "closedAt": "2026-04-30T21:46:21Z",
+          "title": "fix: disclose data transmission to api.parallel.ai and openrouter.ai in research-lookup",
+          "updatedAt": "2026-04-30T21:46:21Z",
+          "createdAt": "2026-04-25T12:21:48Z",
+          "outcome": "merged",
+          "fingerprints": [
+            "sha256:98640a5ad3e27d2352e3762404176390fca8340cf1cc8a2d6524273e2f284d4e"
+          ],
+          "rule_ids": [
+            "SEC-outbound-api-call"
+          ],
+          "stale_90d_emitted": false
         }
       ],
       "rule_adopted": false,
@@ -3541,6 +3558,19 @@
           "title": "fix(skills): align llm-provider stream() signature across platforms",
           "updatedAt": "2026-04-25T07:57:10Z",
           "createdAt": "2026-04-20T18:27:02Z",
+          "outcome": "merged",
+          "fingerprints": [],
+          "rule_ids": [],
+          "stale_90d_emitted": false
+        },
+        {
+          "number": 179,
+          "state": "MERGED",
+          "mergedAt": "2026-04-25T07:57:17Z",
+          "closedAt": "2026-04-25T07:57:17Z",
+          "title": "fix(skills): correct adding-a-command export pattern in .cursor/ skill",
+          "updatedAt": "2026-04-25T07:57:17Z",
+          "createdAt": "2026-04-20T18:28:23Z",
           "outcome": "merged",
           "fingerprints": [],
           "rule_ids": [],
