@@ -4718,3 +4718,4 @@
 {"timestamp":"2026-12-21T04:15:19Z","workflow":"track","event":"finding_outcome","run_id":"50726517533","run_number":468,"data":{"pr":"K-Dense-AI/scientific-agent-skills#149","pr_state":"merged","fingerprints":["sha256:98640a5ad3e27d2352e3762404176390fca8340cf1cc8a2d6524273e2f284d4e"],"rule_ids":["SEC-outbound-api-call"]}}
 {"timestamp":"2026-12-21T04:18:02Z","workflow":"track","event":"finding_outcome","run_id":"50726517533","run_number":468,"data":{"pr":"caliber-ai-org/ai-setup#179","pr_state":"merged","fingerprints":[],"rule_ids":[]}}
 {"timestamp":"2026-12-21T04:25:52Z","workflow":"track","event":"status_check","run_id":"50726517533","run_number":468,"data":{"contributed":46,"tracked":44,"case_study_ready":45,"rule_adopted":1}}
+{"timestamp":"2026-12-21T14:28:33Z","workflow":"discover","event":"search_complete","run_id":"50821855784","run_number":20,"data":{"candidates":175,"new":91,"worthy":32,"oversized":46}}
