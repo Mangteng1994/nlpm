@@ -4754,3 +4754,4 @@
 {"timestamp":"2026-12-27T05:19:24Z","workflow":"suppressions","event":"search_failed","run_id":"52061930588","run_number":20,"data":{"reason":"gh api search returned non-zero — partial or empty results"}}
 {"timestamp":"2026-12-27T05:19:24Z","workflow":"suppressions","event":"scan_complete","run_id":"52061930588","run_number":20,"data":{"candidates":0,"emitted":0,"skipped_self":0,"skipped_dup":0,"skipped_no_overrides":0,"search_ok":false}}
 {"timestamp":"2026-12-27T15:18:06Z","workflow":"track","event":"status_check","run_id":"52127402575","run_number":488,"data":{"contributed":45,"tracked":45,"case_study_ready":46,"rule_adopted":1}}
+{"timestamp":"2026-12-27T15:58:50Z","workflow":"refine-rules","event":"proposals_prepared","run_id":"52133921025","run_number":21,"data":{"proposals":7,"skipped_existing_open":0}}
